@@ -1,0 +1,11 @@
+/* Gawing red ang pink accents / button / background */
+.contact button,
+.contact .submit-button,
+button.submit-button {
+  background-color: red !important;
+  color: white !important;
+}
+
+.contact {
+  background-color: #ffe5e5 !important; /* light red kapalit ng light pink */
+}
